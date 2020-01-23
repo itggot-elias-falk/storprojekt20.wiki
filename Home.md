@@ -15,3 +15,11 @@ Försökt göra någon koll innan man går in på en route
 - Ändra på user information
 - Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
 - Skapa speciell behörighet för admin
+
+01-23
+
+**Gjort idag**
+
+- Gjort klart upload systemet. Man kan nu koppla en skapad folder till en fil du laddar upp. Samt göra den välja att göra den public
+- Skapat ett ER diagram för databasen
+- Ändrat lite i databasen, lagt till några attribut och har lagt till en relationstabell för users och files
