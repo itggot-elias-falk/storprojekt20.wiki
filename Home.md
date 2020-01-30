@@ -34,3 +34,21 @@ __________________________________________________________
 - Ändra på user information
 - Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
 - Skapa speciell behörighet för admin
+
+_______________________________
+
+01-30
+
+**Gjort idag**
+- Gjort så att andra users kan se filer med public_status satt till 0. Har även gjort så att om du äger filen kan du delete:a den från "home" sidan.
+- Skapat och style:at en /user_files route för att se dina filer
+- Skapat en route för att ändra på en fil
+- Gjort så att admin kan delete:a vilken fil som helst i home, dvs där alla public filer visas.
+
+**Ska göra**
+- Kunna dela filer med andra användare
+- Lägga filer i olika mappar (när du inte laddar upp dem)
+- Dela mappar med användare
+- Ändra på user information
+- Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
+
