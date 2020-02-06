@@ -11,7 +11,6 @@ Försökt göra någon koll innan man går in på en route
 
 - Kunna dela filer med andra användare
 - Lägga filer i olika mappar
-- Dela mappar med användare
 - Ändra på user information
 - Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
 - Skapa speciell behörighet för admin
@@ -30,7 +29,6 @@ __________________________________________________________
 **Ska göra**
 - Kunna dela filer med andra användare
 - Lägga filer i olika mappar (när du inte laddar upp dem)
-- Dela mappar med användare
 - Ändra på user information
 - Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
 - Skapa speciell behörighet för admin
@@ -48,7 +46,19 @@ _______________________________
 **Ska göra**
 - Kunna dela filer med andra användare
 - Lägga filer i olika mappar (när du inte laddar upp dem)
-- Dela mappar med användare
 - Ändra på user information
 - Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
 
+_____________________
+
+02-06
+
+**Gjort idag**
+- Skapat ett formulär på /user_files/:file_id
+- Skapat en helper funktion för att få usernames när man ger user_ids som input
+
+**Ska göra**
+- Kunna dela filer med andra användare
+- Ändra på user information
+- Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
+- Skapa mappar
