@@ -62,3 +62,18 @@ _____________________
 - Ändra på user information
 - Ändra på filer -> Filnamn, vilka man delar med, vilken mapp den ligger i
 - Skapa mappar
+
+___________________________
+
+02-20
+
+**Gjort idag**
+- Skrivit om lite kod för att följa MVC
+- skapat en funktion för att load:a databasen
+
+**Ska göra**
+- Dela filer med andra användare
+- Ändra på user info
+- Ändra på filer
+- Skapa mappar
+- Ge admin lite mer funktionalitet
