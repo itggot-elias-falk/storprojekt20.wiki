@@ -77,3 +77,28 @@ ___________________________
 - Ändra på filer
 - Skapa mappar
 - Ge admin lite mer funktionalitet
+
+
+_____________________________
+
+03-19
+
+**Gjort idag**
+- Gjort det möjligt att dela filer med andra
+- Gjort det möjligt att se delade filer med dig
+- Gjort det möjligt att se vilka användare som filen är delad med
+
+**Ska göra**
+- Ta bort delade personer från filen
+- Lägga fil i mapp i edit file
+- Skapa mappar
+- Uppdatera användare, radera användare, ladda upp profilbild
+- Lägg till "owner" i delade filer tabellen
+- Admin ska kunna ändra på users (kanske logga in som en user, orkar ju inte göra UI för admin)
+- Login svårigheter, typ lockout efter 5 försök
+- Kanske ändra på routsen och börja med /:user_id samt ge dem en session[:login_token] och se om den är valid om inte redirecta till "/"
+- Gör så man kommer till login om man inte är inloggad
+- Kanske ta bort .extension för filnamnet i edit file så det inte blir så struligt med att användaren kan ändra på .extension
+- Förbättra hur mapparna hanteras
+- Max limit på filsize vid uppladdning
+- Gör färre sessions fler locals
