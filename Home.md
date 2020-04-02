@@ -102,3 +102,28 @@ _____________________________
 - Förbättra hur mapparna hanteras
 - Max limit på filsize vid uppladdning
 - Gör färre sessions fler locals
+
+_________________________________
+
+04-02
+
+**Gjort idag**
+- kan skapa mappar
+- kan lägga fil i mapp
+- nästan klar med att ta bort personer som har tillgång till filen (allt i slim filen är klar men behöver göra en route och en funktion i app.rb och model.rb som tar bort tillgång till filen)
+- gjorde även om vissa sessions till locals
+
+**Ska göra**
+- Ta bort delade personer från filen
+- Uppdatera användare, radera användare, ladda upp profilbild
+- Lägg till "owner" i delade filer tabellen
+- Admin ska kunna ändra på users (kanske logga in som en user, orkar ju inte göra UI för admin)
+- Login svårigheter, typ lockout efter 5 försök
+- Kanske ändra på routsen och börja med /:user_id samt ge dem en session[:login_token] och se om den är valid om inte redirecta till "/"
+- Gör så man kommer till login om man inte är inloggad
+- Kanske ta bort .extension för filnamnet i edit file så det inte blir så struligt med att användaren kan ändra på .extension
+- Förbättra hur mapparna hanteras
+- Max limit på filsize vid uppladdning
+- Gör färre sessions fler locals
+
+
