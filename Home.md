@@ -126,4 +126,25 @@ _________________________________
 - Max limit på filsize vid uppladdning
 - Gör färre sessions fler locals
 
+________________________________________
+
+04-16
+
+**Skum grej som skedde*
+Behövde ha en form innan en annan form för att den andra formen skulle laddas upp som html. Dvs utan den formen innnan visades inte den andra upp. Väldigt skumt
+
+**Gjort idag**
+- Kan se filer i dina mappar
+- kan nu ta bort delning av en fil
+
+**Ska göra**
+- Uppdatera användare, radera användare, ladda upp profilbild
+- Lägg till "owner" i delade filer tabellen
+- Admin ska kunna ändra på users (kanske logga in som en user, orkar ju inte göra UI för admin)
+- Login svårigheter, typ lockout efter 5 försök
+- Gör så man kommer till login om man inte är inloggad
+- Kanske ta bort .extension för filnamnet i edit file så det inte blir så struligt med att användaren kan ändra på .extension
+- Förbättra hur mapparna hanteras
+- Max limit på filsize vid uppladdning
+- Gör färre sessions fler locals
 
