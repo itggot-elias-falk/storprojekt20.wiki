@@ -148,3 +148,16 @@ Behövde ha en form innan en annan form för att den andra formen skulle laddas 
 - Max limit på filsize vid uppladdning
 - Gör färre sessions fler locals
 
+________________________
+
+25-04
+
+**Gjort idag**
+- Kan ta bort mappar
+- Timeout på att logga in
+- Redirecterar användare utan access
+- Gjort dokumentation (yardoc)
+- Filmat video
+
+**Ska göra**
+- Fixa ON DELETE CASCADE och ON DELETE SET DEFAULT
