@@ -161,3 +161,11 @@ ________________________
 
 **Ska göra**
 - Fixa ON DELETE CASCADE och ON DELETE SET DEFAULT
+
+
+_______________
+
+26-04
+
+**Gjort idag**
+- Fixat ON DELETE CASCADE och ON DELETE SET DEFAULT
